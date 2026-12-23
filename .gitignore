@@ -556,3 +556,11 @@ FodyWeavers.xsd
 *.tlog
 
 # End of https://www.toptal.com/developers/gitignore/api/intellij+all,visualstudio,visualstudiocode,cmake,c,c++
+
+### Repository hygiene ###
+# macOS Finder metadata
+.DS_Store
+**/.DS_Store
+
+# Source Insight project files
+*.srctrl*
